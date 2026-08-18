@@ -1,1 +1,1 @@
-This is for resources for Astro 107
+This material is for supplementary resources for Astro 107 at U Louisville.
